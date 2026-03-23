@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="CampingAPI/CampingAPI.csproj" Id="9e2526c6-7167-4bcb-b1dd-26eeee27e347" />
+  <Project Path="CampingLib/CampingLib.csproj" Id="d2a8e24b-6c96-4726-b549-0b69438bcbaf" />
+  <Project Path="WrapperAPI/WrapperAPI.csproj" Id="895185e0-b673-4f34-a830-2af9d3c9cb86" />
+</Solution>
